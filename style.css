@@ -1,0 +1,79 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffb3d9;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #ff66b2;
+    padding: 25px;
+    border-radius: 20px;
+    width: 320px;
+    text-align: center;
+}
+
+form {
+    background-color: #ff66b2;
+    padding: 25px;
+    border-radius: 20px;
+    width: 320px;
+    text-align: center;
+}
+
+h1, h2, p, label {
+    color: white;
+}
+
+.instructions {
+    background-color: #ff99cc;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+
+    border: none;
+    border-radius: 15px;
+
+    background-color: #ffd166;
+    color: #ff4d6d;
+
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: white;
+}
+
+.choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.choices button {
+    width: 48%;
+}
+
+#feedback {
+    margin-top: 10px;
+    font-weight: bold;
+    color: white;
+}
